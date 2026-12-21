@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praćenje troškova projekata i nabavke | Tempus ERP</title>
+    <meta name="description" content="Praćenje troškova po projektu u realnom vremenu: povežite magacin, nabavku, proizvodnju i radne sate za tačnu profitabilnost projekata uz brz Excel izvoz.">
+    <link rel="canonical" href="https://www.tempuserp.com/projekti-i-troskovi.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tempuserp.com/projekti-i-troskovi.html">
+    <meta property="og:title" content="Praćenje troškova projekata i nabavke | Tempus ERP">
+    <meta property="og:description" content="Povežite svaku nabavku, izdat materijal, proizvodni nalog i radni sat sa konkretnim projektom za tačan pregled troškova i profitabilnosti.">
+    <meta property="og:image" content="https://www.tempuserp.com/media/og-image.jpg">
+    <meta property="og:locale" content="sr_RS">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Praćenje troškova projekata i nabavke | Tempus ERP">
+    <meta name="twitter:description" content="Povežite svaku nabavku, izdat materijal, proizvodni nalog i radni sat sa konkretnim projektom za tačan pregled troškova i profitabilnosti.">
+    <meta name="twitter:image" content="https://www.tempuserp.com/media/og-image.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <link rel="icon" href="media/tempus-logo-200.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Početna",
+              "item": "https://www.tempuserp.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Projekti i troškovi",
+              "item": "https://www.tempuserp.com/projekti-i-troskovi.html"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Kako se obračunavaju stvarni troškovi po projektu u Tempusu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Svaka porudžbina dobavljačima, izdavanje materijala iz magacina, proizvodni nalog i prijavljen radni sat vezuju se za konkretan projekat, pa analitika automatski sabira trošak materijala i rada po periodu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Da li podržavate nabavku u evrima, dinarima i drugim valutama?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Modul nabavke podržava rad sa više valuta, praćenje nabavnih cena po dobavljaču i jasan pregled troškova po projektu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Možemo li da prilagodimo podatke koje vodimo uz svaki projekat?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. Pored investitora, lokacije i statusa, svaki projekat ima 3 prilagodljiva polja koja možete nazvati i koristiti po sopstvenoj metodologiji rada."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container navbar-inner">
+        <a href="index.html" class="navbar-brand">
+            <img src="media/tempus-logo-200.png" alt="Tempus ERP logo" width="36" height="36" class="navbar-logo">
+            <span>Tempus ERP</span>
+        </a>
+
+        <button type="button" class="navbar-toggle" id="navbarToggle" aria-expanded="false" aria-controls="navbarMenu" aria-label="Otvori navigaciju">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </button>
+
+        <nav class="navbar-menu" id="navbarMenu" aria-label="Glavna navigacija">
+            <div class="navbar-links">
+                <a href="index.html#funkcionalnosti">Funkcionalnosti</a>
+                <a href="index.html#cene">Cene</a>
+                <a href="index.html#pitanja">Česta pitanja</a>
+            </div>
+            <div class="navbar-actions">
+                <a href="https://app.tempuserp.com" target="_blank" rel="noopener" class="navbar-login">Prijava</a>
+                <button type="button" class="btn-primary navbar-cta trial-modal-button">Probaj besplatno</button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Sub-page Hero -->
+    <section class="subpage-hero">
+        <div class="container subpage-hero-grid">
+            <div>
+                <nav class="breadcrumb" aria-label="Putanja">
+                    <a href="index.html">Početna</a>
+                    <span aria-hidden="true">/</span>
+                    <span>Projekti i troškovi</span>
+                </nav>
+                <h1 class="subpage-hero-title">Praćenje troškova po projektu, nabavke i profitabilnosti</h1>
+                <p class="subpage-hero-description">
+                    Povežite svaku transakciju iz magacina, porudžbinu, proizvodni nalog i radni sat direktno sa konkretnim projektom. Umesto naknadnog sabiranja računa kada je projekat već gotov, tačne troškove materijala i rada vidite u realnom vremenu.
+                </p>
+                <div class="subpage-hero-actions">
+                    <button type="button" class="btn-primary hero-btn trial-modal-button">Probaj 2 meseca besplatno</button>
+                    <p class="hero-note">Bez instalacija i obaveza, uz našu podršku.</p>
+                </div>
+            </div>
+            <div class="subpage-hero-media">
+                <img src="media/tempus-manager-laptop.webp" alt="Tempus ERP analitika troškova projekata i nabavke na laptopu" width="1600" height="1067">
+            </div>
+        </div>
+    </section>
+
+    <!-- Excel/Viber vs Tempus -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Naknadne Excel tabele vs. Tempus analitika</h2>
+                <p class="section-description">Znajte da li vam je projekat isplativ dok još traje, a ne mesec dana kasnije</p>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card comparison-card-old">
+                    <h3>Razbacani računi i Excel proračuni</h3>
+                    <ul class="comparison-list">
+                        <li>Trošak materijala je u jednoj tabeli, nabavka u mejlovima, a radni sati u svesci.</li>
+                        <li>Tek po završetku posla saznajete da je utrošak probio planirani budžet.</li>
+                        <li>Ručno sabiranje troškova po investitoru ili lokaciji oduzima sate svake nedelje.</li>
+                        <li>Teško je uporediti cene dobavljača i stvarnu profitabilnost sličnih projekata.</li>
+                    </ul>
+                </div>
+
+                <div class="comparison-card comparison-card-new">
+                    <h3>Tempus ERP projekti i analitika</h3>
+                    <ul class="comparison-list">
+                        <li>Svaki ulaz, izlaz, porudžbina, proizvodni nalog i radni sat automatski ulazi u projekat.</li>
+                        <li>Pre-agregirana analitika odmah prikazuje trošak materijala i rada za izabrani period.</li>
+                        <li>Pregled po investitoru, lokaciji i 3 prilagodljiva polja po vašoj meri.</li>
+                        <li>Brz izvoz kompletnih izveštaja u Excel za sastanke ili dalju obradu.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Capabilities -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Šta dobijate u modulu za projekte i nabavku</h2>
+                <p class="section-description">Potpuna slika svakog posla od prve porudžbine do završnog obračuna</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Analitika materijala i rada po periodu</h3>
+                    <p class="benefit-description">
+                        Automatski obračun troškova utrošenog materijala i radnih sati za bilo koji projekat i izabrani vremenski opseg.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Nabavka, dobavljači i više valuta</h3>
+                    <p class="benefit-description">
+                        Vodite porudžbine dobavljačima, prijem robe i istoriju cena u više valuta, direktno povezane sa projektima i magacinom.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Investitori, lokacije i 3 prilagodljiva polja</h3>
+                    <p class="benefit-description">
+                        Evidentirajte investitora, adresu lokacije i do 3 dodatna prilagodljiva polja (npr. broj ugovora, rukovodilac ili faza).
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Trenutni izvoz u Excel</h3>
+                    <p class="benefit-description">
+                        Sve preglede troškova, utrošenih artikala i radnih sati možete u jednom kliku izvesti u Excel tabelu za izveštavanje.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Module FAQs -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Česta pitanja o projektima i troškovima</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Kako se obračunavaju stvarni troškovi po projektu u Tempusu?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Svaka porudžbina dobavljačima, izdavanje materijala iz magacina, proizvodni nalog i prijavljen radni sat vezuju se za konkretan projekat, pa analitika automatski sabira trošak materijala i rada po periodu.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Da li podržavate nabavku u evrima, dinarima i drugim valutama?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Da. Modul nabavke podržava rad sa više valuta, praćenje nabavnih cena po dobavljaču i jasan pregled troškova po projektu.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Možemo li da prilagodimo podatke koje vodimo uz svaki projekat?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Da. Pored investitora, lokacije i statusa, svaki projekat ima 3 prilagodljiva polja koja možete nazvati i koristiti po sopstvenoj metodologiji rada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Modules -->
+    <section class="related-modules">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Povezani moduli u Tempus ERP sistemu</h2>
+                <p class="section-description">Svi moduli su uključeni u svaki paket bez doplate</p>
+            </div>
+
+            <div class="related-modules-grid">
+                <a href="magacin.html" class="related-module-card">
+                    <strong>Magacin i QR skeniranje</strong>
+                    <span>Realno stanje zaliha, popis i izdavanje robe po projektu.</span>
+                    <span class="related-module-arrow">Saznaj više →</span>
+                </a>
+                <a href="evidencija-radnog-vremena.html" class="related-module-card">
+                    <strong>Evidencija radnog vremena</strong>
+                    <span>Radni sati po projektu i neograničeni besplatni nalozi za unos.</span>
+                    <span class="related-module-arrow">Saznaj više →</span>
+                </a>
+                <a href="proizvodnja.html" class="related-module-card">
+                    <strong>Proizvodnja i sastavnice</strong>
+                    <span>BOM sastavnice, nalozi i automatsko razduživanje materijala.</span>
+                    <span class="related-module-arrow">Saznaj više →</span>
+                </a>
+                <a href="index.html#cene" class="related-module-card">
+                    <strong>Cenovnik paketa</strong>
+                    <span>Transparentne cene od €50 mesečno uz 2 meseca besplatno.</span>
+                    <span class="related-module-arrow">Pogledaj cene →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Imajte tačne troškove svakog projekta na dlanu</h2>
+            <p class="cta-description">Isprobajte Tempus ERP 2 meseca besplatno i povežite magacin, nabavku i radne sate na jednom mestu</p>
+
+            <div class="cta-action">
+                <button type="button" class="btn-primary cta-btn trial-modal-button">Probaj 2 meseca besplatno</button>
+                <p class="cta-note">Bez instalacija i obaveza, uz našu podršku.</p>
+            </div>
+
+            <div class="cta-features">
+                <div class="cta-feature">
+                    <div class="cta-feature-value">2 meseca</div>
+                    <div class="cta-feature-label">Potpuno besplatno</div>
+                </div>
+                <div class="cta-feature">
+                    <div class="cta-feature-value">Isti dan</div>
+                    <div class="cta-feature-label">Podrška na srpskom</div>
+                </div>
+                <div class="cta-feature">
+                    <div class="cta-feature-value">✓</div>
+                    <div class="cta-feature-label">Garantovan kvalitet</div>
+                </div>
+            </div>
+
+            <div class="cta-footer">
+                <nav class="footer-nav" aria-label="Navigacija u podnožju">
+                    <a href="index.html">Početna</a>
+                    <a href="magacin.html">Magacin</a>
+                    <a href="evidencija-radnog-vremena.html">Radno vreme</a>
+                    <a href="proizvodnja.html">Proizvodnja</a>
+                    <a href="projekti-i-troskovi.html">Projekti i troškovi</a>
+                    <a href="index.html#cene">Cenovnik</a>
+                    <a href="https://app.tempuserp.com" target="_blank" rel="noopener">Prijava</a>
+                </nav>
+                <p>
+                    <span>Tempus ERP - Napravljen za srpske firme</span>
+                    <span aria-hidden="true">|</span>
+                    <a href="mailto:info@tempuserp.com">info@tempuserp.com</a>
+                    <span aria-hidden="true">|</span>
+                    <a href="tel:+381648202951">+381 64 820 2951</a>
+                </p>
+                <div class="cta-social" aria-label="Društvene mreže">
+                    <a href="https://www.linkedin.com/company/tempuserp" target="_blank" rel="noopener noreferrer" class="cta-social-link" aria-label="Tempus ERP LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://www.instagram.com/tempuserp/" target="_blank" rel="noopener noreferrer" class="cta-social-link" aria-label="Tempus ERP Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div id="trial-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="trial-modal-title">
+    <div class="modal-content">
+        <button type="button" class="close-button" id="closeTrialModal" aria-label="Zatvori prozor">&times;</button>
+        <h2 id="trial-modal-title">Započnite besplatni probni period</h2>
+        <p>Popunite formu ispod i naš tim će vas kontaktirati u najkraćem roku.</p>
+        <form id="trial-form">
+            <div class="form-group">
+                <label for="name">Puno ime i prezime</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email adresa</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+            <div class="form-group">
+                <label for="phone">Broj telefona</label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel">
+            </div>
+            <div class="form-group">
+                <label for="company">Naziv firme</label>
+                <input type="text" id="company" name="company" required autocomplete="organization">
+            </div>
+            <input type="text" id="address" name="address" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="text" id="company_website" name="company_website" style="display:none" tabindex="-1" autocomplete="off">
+            <div id="trial-form-error" class="form-error" role="alert" hidden>
+                Došlo je do greške pri slanju prijave. Molimo pokušajte ponovo ili nas kontaktirajte direktno na
+                <a href="mailto:info@tempuserp.com">info@tempuserp.com</a> ili
+                <a href="tel:+381648202951">+381 64 820 2951</a>.
+            </div>
+            <button type="submit" id="trial-submit-btn" class="btn-primary">Pošalji prijavu</button>
+        </form>
+    </div>
+</div>
+
+<div id="trial-confirm-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-content">
+        <button type="button" class="close-button close-confirm-modal" aria-label="Zatvori prozor">&times;</button>
+        <h2 id="confirm-modal-title">Prijava je uspešno poslata!</h2>
+        <p>Hvala na interesovanju. Naš tim će vas uskoro kontaktirati radi dogovora oko probnog perioda.</p>
+        <button type="button" class="btn-primary close-confirm-modal">U redu</button>
+    </div>
+</div>
+
+<script src="site.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8049c5e886934be48baedafa59e27abb"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

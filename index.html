@@ -3,411 +3,821 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tempus - ERP sistem za mala i srednja preduzeća</title>
-    <meta name="description" content="Tempus - Moderan ERP sistem za upravljanje radnim vremenom, zalihama, narudžbinama i projektima. Probajte 2 meseca besplatno!">
+    <title>Tempus ERP – Magacin, proizvodnja, nabavka i tim na jednom mestu</title>
+    <meta name="description" content="Tempus ERP za mala i srednja preduzeća u Srbiji: kontrolišite magacin, nabavku, proizvodnju, radno vreme i stvarne troškove projekata. Probajte 2 meseca besplatno.">
+    <link rel="canonical" href="https://www.tempuserp.com/">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tempuserp.com/">
+    <meta property="og:title" content="Tempus ERP – Magacin, proizvodnja i tim. Sve na jednom mestu.">
+    <meta property="og:description" content="Kontrolišite zalihe, nabavku, radno vreme i stvarne troškove svakog projekta - bez Excel tabela i Viber grupa. Probajte 2 meseca besplatno.">
+    <meta property="og:image" content="https://www.tempuserp.com/media/og-image.jpg">
+    <meta property="og:locale" content="sr_RS">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tempus ERP – Magacin, proizvodnja i tim. Sve na jednom mestu.">
+    <meta name="twitter:description" content="Kontrolišite zalihe, nabavku, radno vreme i stvarne troškove svakog projekta - bez Excel tabela i Viber grupa.">
+    <meta name="twitter:image" content="https://www.tempuserp.com/media/og-image.jpg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="site.css">
     <link rel="stylesheet" href="animations.css">
-    <link rel="icon" href="media/tempus-logo-200.png"/>
+    <link rel="icon" href="media/tempus-logo-200.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Tempus ERP",
+          "url": "https://www.tempuserp.com/",
+          "logo": "https://www.tempuserp.com/media/tempus-logo-200.png",
+          "email": "info@tempuserp.com",
+          "telephone": "+381648202951",
+          "sameAs": [
+            "https://www.linkedin.com/company/tempuserp",
+            "https://www.instagram.com/tempuserp/"
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Tempus ERP",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web",
+          "inLanguage": "sr",
+          "url": "https://www.tempuserp.com/",
+          "description": "Poslovni softver za mala i srednja preduzeća u Srbiji koji kontroliše zalihe, nabavku, proizvodnju, radno vreme i stvarne troškove svakog projekta.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Essential",
+              "price": "50",
+              "priceCurrency": "EUR",
+              "description": "Do 3 aktivna korisnika, beskonačno običnih korisnika, sve funkcionalnosti uključene."
+            },
+            {
+              "@type": "Offer",
+              "name": "Business",
+              "price": "120",
+              "priceCurrency": "EUR",
+              "description": "Do 10 aktivnih korisnika, beskonačno običnih korisnika, telefonska podrška isti dan."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Da li Tempus menja knjigovodstveni program i e-Fakture (SEF)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ne - Tempus pokriva operativu vaše firme (magacin, nabavku, radno vreme, proizvodnju i analitiku troškova po projektima) i savršeno dopunjuje vašeg knjigovođu i postojeći program za fakturisanje."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Da li je moguće uvesti podatke iz starog sistema?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da, Tempus podržava uvoz vaših podataka iz Excel tabela i drugih formata. Naš tim vam pomaže u migraciji podataka bez prekida svakodnevnog rada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Da li Tempus radi na mobilnim uređajima?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Apsolutno! Tempus je pristupačan sa svih uređaja i prilagođen svim veličinama ekrana - od računara u kancelariji do tableta i telefona u magacinu."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kakva je bezbednost podataka?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Koristi se savremeno šifrovanje, redovne rezervne (backup) kopije i serveri u EU. Svi podaci su zaštićeni u skladu sa GDPR propisima, a nudimo i opciju potpuno odvojenog servera za dodatnu izolaciju."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Da li mogu da prilagodim sistem potrebama moje firme?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da, Tempus se fleksibilno podešava prema vašim ulogama i procesima. Redovno uvodimo unapređenja na osnovu realnih potreba korisnika."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Šta se dešava posle probnog perioda?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nakon isteka besplatnog probnog perioda od 2 meseca, možete nastaviti korišćenje kroz paket koji odgovara vašem timu. Cene počinju od 50€ mesečno, a sve funkcionalnosti su uključene u svaki paket. Za prvih 10 kupaca po planu dostupna je i doživotna licenca uz jednokratnu uplatu, bez godišnjih troškova."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
-<!-- Hero Section -->
-<section class="hero-section">
-    <div class="hero-grid">
-        <div class="hero-content fade-in-group">
-            <h1 class="hero-title fade-in-element">
-                Jedan alat.<br>
-                <span class="hero-title-accent typewriter" data-text="Sve za vaše poslovanje."></span>
-            </h1>
-            <p class="hero-description fade-in-element">
-                Tempus pojednostavljuje vođenje firme – od evidencije vremena do upravljanja zalihama.
-            </p>
-            <button class="btn-primary hero-btn trial-modal-button">
-                Probaj 2 meseca besplatno
-            </button>
-            <p class="hero-note">
-                Uz našu podršku. Bez obaveza.
-            </p>
-        </div>
+<!-- Sticky Navbar -->
+<header class="navbar">
+    <div class="container navbar-inner">
+        <a href="#" class="navbar-brand">
+            <img src="media/tempus-logo-200.png" alt="Tempus ERP logo" width="36" height="36" class="navbar-logo">
+            <span>Tempus ERP</span>
+        </a>
 
-        <div class="hero-image-container fade-in-element" id="heroVideoContainer">
-            <video 
-                id="tempusVideo"
-                class="hero-video" 
-                playsinline
-                controlsList="nodownload"
-                poster="media/thumbnail.png">
-                <source src="https://res.cloudinary.com/djjumy6jp/video/upload/v1772374841/Tempus_Hero_Ad_cpegaw.mp4" type="video/mp4">
-                Vaš pretraživač ne podržava video.
-            </video>
-            
-            <div class="custom-play-btn" id="playOverlay">
-                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M8 5v14l11-7z"/>
-                </svg>
+        <button type="button" class="navbar-toggle" id="navbarToggle" aria-expanded="false" aria-controls="navbarMenu" aria-label="Otvori navigaciju">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </button>
+
+        <nav class="navbar-menu" id="navbarMenu" aria-label="Glavna navigacija">
+            <div class="navbar-links">
+                <a href="#funkcionalnosti">Funkcionalnosti</a>
+                <a href="#cene">Cene</a>
+                <a href="#pitanja">Česta pitanja</a>
             </div>
-        </div>
+            <div class="navbar-actions">
+                <a href="https://app.tempuserp.com" target="_blank" rel="noopener" class="navbar-login">Prijava</a>
+                <button type="button" class="btn-primary navbar-cta trial-modal-button">Probaj besplatno</button>
+            </div>
+        </nav>
     </div>
-</section>
+</header>
 
-<!-- Benefits Section -->
-<section class="benefits-section">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">
-                Zašto je Tempus najbolji izbor za vašu firmu?
-            </h2>
-            <p class="section-description">
-                Kreiran je specifično za potrebe malih i srednjih preduzeća u Srbiji
-            </p>
-        </div>
-
-        <div class="benefits-grid">
-            <div class="benefit-card">
-                <div class="benefit-icon">
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"/>
-                        <polyline points="12,6 12,12 16,14"/>
-                    </svg>
-                </div>
-                <h3 class="benefit-title">Praćenje vremena bez muke</h3>
-                <p class="benefit-description">
-                    Jednostavno evidentiranje radnog vremena sa automatskim izvodima i preciznim statistikama za svaki tim i projekat.
+<main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in-element">
+                    Magacin, proizvodnja i tim.<br>
+                    <span class="hero-title-accent">Sve na jednom mestu.</span>
+                </h1>
+                <p class="hero-description fade-in-element">
+                    Poslovni softver koji kontroliše zalihe, nabavku, radno vreme i stvarne troškove svakog projekta.
                 </p>
-            </div>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                        <polyline points="3.27,6.96 12,12.01 20.73,6.96"/>
-                        <line x1="12" y1="22.08" x2="12" y2="12"/>
-                    </svg>
-                </div>
-                <h3 class="benefit-title">Pametno upravljanje zalihama</h3>
-                <p class="benefit-description">
-                    Potpuna kontrola nad artiklima, kategorijama i materijalima sa automatskim upozorenjem kada su zalihe na minimumu.
-                </p>
-            </div>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                        <polyline points="14,2 14,8 20,8"/>
-                        <line x1="16" y1="13" x2="8" y2="13"/>
-                        <line x1="16" y1="17" x2="8" y2="17"/>
-                        <polyline points="10,9 9,9 8,9"/>
-                    </svg>
-                </div>
-                <h3 class="benefit-title">Sve narudžbine na jednom mestu</h3>
-                <p class="benefit-description">
-                    Upravljanje narudžbinama, projektima i dobavljačima kroz jednostavan interfejs sa naprednim filterima i pretragom.
-                </p>
-            </div>
-
-            <div class="benefit-card">
-                <div class="benefit-icon">
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                        <polyline points="22,4 12,14.01 9,11.01"/>
-                    </svg>
-                </div>
-                <h3 class="benefit-title">Bez greške – bez papira</h3>
-                <p class="benefit-description">
-                    Digitalizacija svih procesa sa realnom kontrolom kvaliteta i kompletnom istorijom svih transakcija u vašoj firmi.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="section-divider"> </div>
-
-<!-- Demo Section -->
-<section class="demo-section">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">
-                Pristupite sa bilo kog uređaja
-            </h2>
-            <p class="section-description">
-                Isti podaci, ista funkcionalnost, bilo da koristite računar, tablet ili telefon
-            </p>
-        </div>
-
-        <div class="demo-grid">
-            <div class="demo-content">
-                <h3 class="demo-subtitle">
-                    Potpuna funkcionalnost na svakom ekranu
-                </h3>
-                <div class="demo-features">
-                    <div class="demo-feature">
-                        <div class="demo-bullet"></div>
-                        <span>Kompletna kontrola nad svim poslovnim procesima</span>
-                    </div>
-                    <div class="demo-feature">
-                        <div class="demo-bullet"></div>
-                        <span>Napredni izvodi i analitika</span>
-                    </div>
-                    <div class="demo-feature">
-                        <div class="demo-bullet"></div>
-                        <span>Optimizovano za sve veličine ekrana</span>
-                    </div>
-                </div>
-            </div>
-            <div class="demo-image-container">
-                <img
-                        src="media/tempus-manager-laptop-updated-compressed.jpg"
-                        alt="Tempus ERP Dashboard - glavni pregled sa statistikama i narudžbinama"
-                        class="demo-image"
-                >
-            </div>
-        </div>
-
-        <div class="demo-grid demo-grid-reverse">
-            <div class="demo-image-container demo-mobile">
-                <img
-                        src="media/warehouse-worker-tablet-scanner.jpg"
-                        alt="Tempus ERP na tabletu - magacioner evidentira zalihe"
-                        class="demo-image"
-                >
-            </div>
-            <div class="demo-content">
-                <h3 class="demo-subtitle">
-                    Idealno za rad na terenu
-                </h3>
-                <div class="demo-features">
-                    <div class="demo-feature">
-                        <div class="demo-bullet"></div>
-                        <span>Magacioner sa tabletom evidentira zalihe</span>
-                    </div>
-<!--                    <div class="demo-feature">-->
-<!--                        <div class="demo-bullet"></div>-->
-<!--                        <span>Zaposleni prijavljuje rad sa telefona</span>-->
-<!--                    </div>-->
-                    <div class="demo-feature">
-                        <div class="demo-bullet"></div>
-                        <span>Menadžer prati sve sa bilo kog uređaja</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<div class="section-divider"> </div>
-
-<!-- Testimonials Section -->
-<section class="testimonials-section">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">
-                Već se koristi – i stalno se unapređuje
-            </h2>
-            <p class="section-description">
-                Tempus raste kroz saradnju sa korisnicima. Sve funkcionalnosti razvijamo na osnovu
-                realnih potreba iz prakse, što znači da dobijate alat koji stvarno rešava vaše probleme.
-            </p>
-        </div>
-
-        <div class="testimonial-container" title="Poseti Ralex sajt">
-            <a href="https://ralex.rs" target="_blank" class="testimonial-card testimonial-clickable">
-                <div class="testimonial-logo">
-                    <img class="ralex-logo" src="media/ralex.jpg" alt="Ralex logo"/>
-                </div>
-                <div class="testimonial-body">
-                    <p class="testimonial-text">
-                        Ralex uspešno koristi sve funkcionalnosti Tempus sistema u svojoj proizvodnji.
+                <div class="hero-actions fade-in-element">
+                    <button type="button" class="btn-primary hero-btn trial-modal-button">
+                        Probaj 2 meseca besplatno
+                    </button>
+                    <p class="hero-note">
+                        Bez instalacija i obaveza, uz našu podršku.
                     </p>
                 </div>
-            </a>
+            </div>
+
+            <div class="hero-image-container fade-in-element" id="heroVideoContainer">
+                <video
+                    id="tempusVideo"
+                    class="hero-video"
+                    playsinline
+                    preload="metadata"
+                    controlsList="nodownload"
+                    poster="media/thumbnail.webp">
+                    <source src="https://res.cloudinary.com/djjumy6jp/video/upload/v1772374841/Tempus_Hero_Ad_cpegaw.mp4" type="video/mp4">
+                    Vaš pretraživač ne podržava video.
+                </video>
+
+                <button type="button" class="custom-play-btn" id="playOverlay" aria-label="Pokreni video prezentaciju">
+                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+            </div>
         </div>
+    </section>
 
-        <div class="testimonial-footer">
-            <p class="testimonial-message">
-                U Tempusu, svaki korisnik ima uticaj. Vaše potrebe nas oblikuju.
-            </p>
+    <!-- Benefits / Features Section -->
+    <section id="funkcionalnosti" class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Sve što je potrebno za operativno vođenje firme
+                </h2>
+                <p class="section-description">
+                    Tempus je kreiran specifično za realne potrebe proizvodnih i uslužnih preduzeća u Srbiji
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Evidencija radnog vremena</h3>
+                    <p class="benefit-description">
+                        Praćenje radnih sati po projektu i zaposlenom uz pregledne dnevne i lične izveštaje, bez ručnog prepisivanja.
+                    </p>
+                    <a href="evidencija-radnog-vremena.html" class="benefit-link">Saznaj više →</a>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27,6.96 12,12.01 20.73,6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Magacin i QR skeniranje</h3>
+                    <p class="benefit-description">
+                        Stanje zaliha u realnom vremenu, brzo izdavanje i vraćanje robe putem QR koda, lak popis i upozorenja za minimalne količine.
+                    </p>
+                    <a href="magacin.html" class="benefit-link">Saznaj više →</a>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Nabavka i dobavljači</h3>
+                    <p class="benefit-description">
+                        Kreiranje porudžbina, podrška za više valuta, evidencija prijema robe i pregledno praćenje nabavnih cena po dobavljaču.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Proizvodnja i sastavnice</h3>
+                    <p class="benefit-description">
+                        Definisanje BOM sastavnica, praćenje proizvodnih naloga i automatsko razduživanje utrošenog materijala iz magacina.
+                    </p>
+                    <a href="proizvodnja.html" class="benefit-link">Saznaj više →</a>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Analitika troškova projekata</h3>
+                    <p class="benefit-description">
+                        Tačan pregled troškova materijala i rada po projektu i vremenskom periodu, uz jednostavan izvoz izveštaja u Excel.
+                    </p>
+                    <a href="projekti-i-troskovi.html" class="benefit-link">Saznaj više →</a>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22,4 12,14.01 9,11.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-title">Bez obuke i bez papira</h3>
+                    <p class="benefit-description">
+                        9 prilagođenih korisničkih uloga, intuitivan interfejs na srpskom jeziku i kompletna istorija svih transakcija u firmi.
+                    </p>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- FAQ Section -->
-<section class="faq-section">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">
-                Često postavljana pitanja
-            </h2>
-            <p class="section-description">
-                Odgovori na najčešća pitanja naših korisnika
-            </p>
-        </div>
+    <div class="section-divider"></div>
 
-        <div class="faq-container">
-            <div class="accordion">
-                <div class="accordion-item">
-                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        Da li je moguće uvesti podatke iz starog sistema?
-                        <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6,9 12,15 18,9"/>
-                        </svg>
-                    </button>
-                    <div class="accordion-content">
-                        <p>Da, Tempus podržava uvoz vaših podataka raznih formata. Naš tim će vam pomoći u migraciji podataka bez prekida rada.</p>
+    <!-- Demo Section -->
+    <section class="demo-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Pristupite sa bilo kog uređaja
+                </h2>
+                <p class="section-description">
+                    Isti podaci i puna funkcionalnost u kancelariji, pogonu ili na terenu - na računaru, tabletu ili telefonu
+                </p>
+            </div>
+
+            <div class="demo-grid">
+                <div class="demo-content">
+                    <h3 class="demo-subtitle">
+                        Potpuna kontrola na svakom ekranu
+                    </h3>
+                    <div class="demo-features">
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Pregled celokupne operative i troškova u realnom vremenu</span>
+                        </div>
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Jasni izveštaji po projektima, zaposlenima i artiklima</span>
+                        </div>
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Optimizovano za sve veličine ekrana bez instalacije</span>
+                        </div>
                     </div>
                 </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        Da li Tempus radi na mobilnim uređajima?
-                        <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6,9 12,15 18,9"/>
-                        </svg>
-                    </button>
-                    <div class="accordion-content">
-                        <p>Apsolutno! Tempus je pristupačan sa svih uređaja i raznih veličina erkana.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        Kakva je bezbednost podataka?
-                        <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6,9 12,15 18,9"/>
-                        </svg>
-                    </button>
-                    <div class="accordion-content">
-                        <p>Koristi se najnaprednije šifrovanje, redovne backup kopije i serveri u EU. Svi podaci su zaštićeni u skladu sa GDPR propisima. Nudimo i varijantu odvojenog, zasebnog servera sa podacima koji pruža dodatnu sigurnost.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        Da li mogu da prilagodim sistem potrebama moje firme?
-                        <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6,9 12,15 18,9"/>
-                        </svg>
-                    </button>
-                    <div class="accordion-content">
-                        <p>Da, Tempus se može potpuno prilagoditi vašim procesima. Njegov dizajn vam omogućuje da birate kako želite da ga koristite, a tu smo da ostvarimo vašu svaku novu ideju i razvoj preduzeća. </p>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
-                        Šta se dešava posle probnog perioda?
-                        <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6,9 12,15 18,9"/>
-                        </svg>
-                    </button>
-                    <div class="accordion-content">
-                        <p>
-                            Nakon isteka probnog perioda od 2 meseca, možete nastaviti korišćenje Tempusa kroz jedan od naših pretplatnih modela.
-                            Cene se kreću već od <strong>40€ mesečno</strong>, u zavisnosti od veličine tima i potrebnih funkcionalnosti.
-                        </p>
-                        <p>
-                            Trenutno nudimo <strong>doživotnu licencu</strong> uz <strong>besplatnu podršku</strong> i dodatne pogodnosti.
-                            Kontaktirajte nas kako bismo zajedno definisali ponudu koja odgovara vašem poslovanju.
-                        </p>
-                    </div>
+                <div class="demo-image-container">
+                    <img
+                        src="media/tempus-manager-laptop.webp"
+                        alt="Tempus ERP kontrolna tabla na laptopu – pregled zaliha, projekata i narudžbina"
+                        width="1600"
+                        height="1067"
+                        loading="lazy"
+                        class="demo-image"
+                    >
                 </div>
             </div>
 
-            <div class="faq-footer">
-                <p>Imate dodatna pitanja?</p>
-                <a href="mailto:info@tempuserp.com" class="faq-link">
-                    Kontaktirajte nas →
+            <div class="demo-grid demo-grid-reverse">
+                <div class="demo-image-container demo-mobile">
+                    <img
+                        src="media/warehouse-worker-tablet-scanner.webp"
+                        alt="Tempus ERP na tabletu – magacioner skenira i evidentira zalihe"
+                        width="1200"
+                        height="800"
+                        loading="lazy"
+                        class="demo-image"
+                    >
+                </div>
+                <div class="demo-content">
+                    <h3 class="demo-subtitle">
+                        Praktičan za magacin, pogon i teren
+                    </h3>
+                    <div class="demo-features">
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Magacioner sa tabletom ili telefonom skenira QR kodove i izdaje robu</span>
+                        </div>
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Zaposleni unose radno vreme direktno sa svog telefona</span>
+                        </div>
+                        <div class="demo-feature">
+                            <div class="demo-bullet"></div>
+                            <span>Menadžer u svakom trenutku vidi tačno stanje sa bilo kog uređaja</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Reference / Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Dokazan u svakodnevnoj proizvodnji
+                </h2>
+                <p class="section-description">
+                    Tempus razvijamo u direktnoj saradnji sa domaćim firmama, rešavajući konkretne operativne izazove iz prakse.
+                </p>
+            </div>
+
+            <div class="testimonial-container">
+                <a href="https://ralex.rs" target="_blank" rel="noopener" class="reference-card" title="Posetite sajt kompanije Ralex d.o.o.">
+                    <div class="reference-header">
+                        <img class="ralex-logo" src="media/ralex.webp" alt="Ralex d.o.o. logo" width="360" height="272" loading="lazy">
+                        <div class="reference-meta">
+                            <span class="reference-industry">Proizvodno preduzeće</span>
+                            <h3 class="reference-company">Ralex d.o.o. <span class="reference-external" aria-hidden="true">↗</span></h3>
+                            <span class="reference-domain">ralex.rs</span>
+                        </div>
+                    </div>
+
+                    <p class="reference-summary">
+                        Ralex d.o.o. svakodnevno koristi Tempus ERP za centralizovano vođenje operative - povezujući magacin, nabavku, evidenciju radnog vremena i proizvodnju u jedinstven sistem.
+                    </p>
+
+                    <ul class="reference-pillars" aria-label="Moduli koje Ralex d.o.o. svakodnevno koristi">
+                        <li>Magacin i stanje zaliha</li>
+                        <li>Nabavka i prijem robe</li>
+                        <li>Evidencija radnog vremena</li>
+                        <li>Proizvodnja i nalozi</li>
+                    </ul>
                 </a>
+
+                <!-- TODO: Zameniti citatom kada Ralex odobri -->
+                <!--
+                <figure class="testimonial-quote">
+                    <blockquote>
+                        „Ovde uneti odobreni citat predstavnika kompanije Ralex d.o.o. o svakodnevnom korišćenju Tempus ERP sistema.“
+                    </blockquote>
+                    <figcaption>
+                        <strong>Ime i prezime</strong>, Funkcija - Ralex d.o.o.
+                    </figcaption>
+                </figure>
+                -->
+            </div>
+
+            <div class="testimonial-footer">
+                <p class="testimonial-message">
+                    U Tempusu svaki korisnik ima direktan uticaj. Želje naših klijenata oblikuju budućnost Tempusa.
+                </p>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Final CTA Section -->
-<section class="cta-section">
-    <div class="container">
-        <h2 class="cta-title">
-            Počnite da upravljate firmom pametnije
-        </h2>
-        <p class="cta-description">
-            Digitalizujte svoje poslovanje kao što je uradio i Ralex d.o.o. sa Tempus ERP sistemom
-        </p>
+    <!-- Pricing Section -->
+    <section id="cene" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Jasne i predvidive cene
+                </h2>
+                <p class="section-description">
+                    Svaki paket uključuje sve funkcionalnosti, a plan birate na osnovu broja korisnika.
+                </p>
+            </div>
 
-        <div class="cta-action">
-            <button class="btn-primary cta-btn trial-modal-button">
-                Probaj 2 meseca besplatno
-            </button>
-            <p class="cta-note">
-                Bez kreditne kartice. Bez obaveza.
+            <!-- Banner -->
+            <div class="pricing-banners">
+                <div class="pricing-banner pricing-banner-trial">
+                    <div class="pricing-banner-badge">2 meseca gratis</div>
+                    <p>
+                        <strong>Besplatni probni period: 2 meseca</strong> - Neograničen broj korisnika, besplatna implementacija i konfiguracija, redovni sastanci po dogovoru.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-grid">
+                <!-- Essential -->
+                <article class="pricing-card">
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-plan-name">Essential</h3>
+                        <p class="pricing-plan-users">
+                            Do 3 aktivna korisnika + <a href="#besplatni-korisnici" class="pricing-free-users-link">beskonačno običnih korisnika</a>
+                        </p>
+                    </div>
+
+                    <div class="pricing-price-block">
+                        <div class="pricing-monthly">
+                            <span class="pricing-amount">€50</span>
+                            <span class="pricing-period">/ mes</span>
+                        </div>
+                        <div class="pricing-annual">
+                            <strong>€500 / god</strong> <span>(2 meseca gratis – ušteda €100)</span>
+                        </div>
+                        <div class="pricing-lifetime">
+                            Doživotna licenca: <strong>€2.000 doživotno</strong>
+                        </div>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li>Sve funkcionalnosti sistema uključene</li>
+                        <li>Do 3 aktivna operativna korisnika</li>
+                        <li>Email podrška (odgovor u roku od 24h)</li>
+                        <li>Besplatna implementacija i obuka</li>
+                    </ul>
+
+                    <button type="button" class="btn-secondary pricing-cta trial-modal-button">
+                        Probaj 2 meseca besplatno
+                    </button>
+                </article>
+
+                <!-- Business (Featured) -->
+                <article class="pricing-card pricing-card-featured">
+                    <div class="pricing-popular-badge">Najpopularnije</div>
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-plan-name">Business</h3>
+                        <p class="pricing-plan-users">
+                            Do 10 aktivnih korisnika + <a href="#besplatni-korisnici" class="pricing-free-users-link">beskonačno običnih korisnika</a>
+                        </p>
+                    </div>
+
+                    <div class="pricing-price-block">
+                        <div class="pricing-monthly">
+                            <span class="pricing-amount">€120</span>
+                            <span class="pricing-period">/ mes</span>
+                        </div>
+                        <div class="pricing-annual">
+                            <strong>€1.200 / god</strong> <span>(2 meseca gratis – ušteda €240)</span>
+                        </div>
+                        <div class="pricing-lifetime">
+                            Doživotna licenca: <strong>€4.800 doživotno</strong>
+                        </div>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li>Sve funkcionalnosti sistema uključene</li>
+                        <li>Do 10 aktivnih operativnih korisnika</li>
+                        <li>Telefonska podrška (odgovor isti dan)</li>
+                        <li>Besplatna implementacija i konfiguracija</li>
+                    </ul>
+
+                    <button type="button" class="btn-primary pricing-cta trial-modal-button">
+                        Probaj 2 meseca besplatno
+                    </button>
+                </article>
+
+                <!-- Enterprise -->
+                <article class="pricing-card">
+                    <div class="pricing-card-header">
+                        <h3 class="pricing-plan-name">Enterprise</h3>
+                        <p class="pricing-plan-users">
+                            10+ korisnika + <a href="#besplatni-korisnici" class="pricing-free-users-link">beskonačno običnih korisnika</a>
+                        </p>
+                    </div>
+
+                    <div class="pricing-price-block">
+                        <div class="pricing-monthly">
+                            <span class="pricing-amount">Na upit</span>
+                        </div>
+                        <div class="pricing-annual">
+                            <span>Prilagođena ponuda za veće timove</span>
+                        </div>
+                        <div class="pricing-lifetime">
+                            Mogućnost zasebnog servera i prilagođavanja
+                        </div>
+                    </div>
+
+                    <ul class="pricing-features">
+                        <li>Sve funkcionalnosti sistema uključene</li>
+                        <li>10+ aktivnih operativnih korisnika</li>
+                        <li>Prioritetna instant podrška</li>
+                        <li>Posvećena podrška pri migraciji podataka</li>
+                    </ul>
+
+                    <button type="button" class="btn-secondary pricing-cta trial-modal-button">
+                        Zatražite ponudu
+                    </button>
+                </article>
+            </div>
+
+            <!-- Highlight Boxes -->
+            <div class="pricing-highlights">
+                <div class="pricing-highlight-box">
+                    <h4>Dodatni korisnici između paketa</h4>
+                    <p>
+                        <strong>€15 / korisnik / mesec</strong> (iznad Essential, a ispod Business plana - plaćate samo onoliko mesta koliko vam zaista treba).
+                    </p>
+                </div>
+
+                <div id="besplatni-korisnici" class="pricing-highlight-box">
+                    <h4>Neograničeni besplatni korisnici</h4>
+                    <p>
+                        Korisnici sa ulogom <strong>Samo čitanje</strong> i <strong>Unos radnog vremena</strong> ne ulaze u kvotu i ne naplaćuju se.
+                    </p>
+                </div>
+            </div>
+
+            <p class="pricing-footer-note">
+                Cene su iskazane bez PDV-a.
             </p>
         </div>
+    </section>
 
-        <div class="cta-features">
-            <div class="cta-feature">
-                <div class="cta-feature-value">2 meseca</div>
-                <div class="cta-feature-label">Potpuno besplatno</div>
+    <!-- FAQ Section -->
+    <section id="pitanja" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Često postavljana pitanja
+                </h2>
+                <p class="section-description">
+                    Odgovori na najčešća pitanja naših korisnika
+                </p>
             </div>
-            <div class="cta-feature">
-                <div class="cta-feature-value">24/7</div>
-                <div class="cta-feature-label">Tehnička podrška</div>
-            </div>
-            <div class="cta-feature">
-                <div class="cta-feature-value">✓</div>
-                <div class="cta-feature-label">Garantovan kvalitet</div>
+
+            <div class="faq-container">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Da li Tempus menja knjigovodstveni program i e-Fakture (SEF)?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Ne - Tempus pokriva operativu vaše firme (magacin, nabavku, radno vreme, proizvodnju i analitiku troškova po projektima) i savršeno dopunjuje vašeg knjigovođu i postojeći program za fakturisanje.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Da li je moguće uvesti podatke iz starog sistema?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Da, Tempus podržava uvoz vaših podataka iz Excel tabela i drugih formata. Naš tim vam pomaže u migraciji podataka bez prekida svakodnevnog rada.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Da li Tempus radi na mobilnim uređajima?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Apsolutno! Tempus je pristupačan sa svih uređaja i prilagođen svim veličinama ekrana - od računara u kancelariji do tableta i telefona u magacinu.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Kakva je bezbednost podataka?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Koristi se savremeno šifrovanje, redovne rezervne (backup) kopije i serveri u EU. Svi podaci su zaštićeni u skladu sa GDPR propisima, a nudimo i opciju potpuno odvojenog servera za dodatnu izolaciju.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Da li mogu da prilagodim sistem potrebama moje firme?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Da, Tempus se fleksibilno podešava prema vašim ulogama i procesima. Redovno uvodimo unapređenja na osnovu realnih potreba korisnika.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" onclick="toggleAccordion(this)">
+                            <span>Šta se dešava posle probnog perioda?</span>
+                            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6,9 12,15 18,9"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p>
+                                Nakon isteka besplatnog probnog perioda od 2 meseca, možete nastaviti korišćenje kroz paket koji odgovara vašem timu.
+                                Cene počinju od <strong>50€ mesečno</strong>, a sve funkcionalnosti su uključene u svaki paket.
+                            </p>
+                            <p>
+                                Za prvih 10 kupaca po planu dostupna je i <strong>doživotna licenca</strong> uz jednokratnu uplatu, bez godišnjih troškova.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-footer">
+                    <p>Imate dodatna pitanja?</p>
+                    <a href="mailto:info@tempuserp.com" class="faq-link">
+                        Kontaktirajte nas →
+                    </a>
+                </div>
             </div>
         </div>
+    </section>
 
-        <div class="cta-footer">
-            <p>
-                <span>Tempus ERP - Napravljen za srpske firme</span>
-                <span>|</span>
-                <a href="mailto:info@tempuserp.com">info@tempuserp.com</a>
-                <span>|</span>
-                <a href="tel:+381648202951">+381 64 8202951</a>
+    <!-- Final CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">
+                Počnite da upravljate firmom pametnije
+            </h2>
+            <p class="cta-description">
+                Digitalizujte operativu svoje firme kao što je to učinio Ralex d.o.o. uz Tempus ERP sistem
             </p>
-        </div>
-    </div>
-</section>
 
-<div id="trial-modal" class="modal">
+            <div class="cta-action">
+                <button type="button" class="btn-primary cta-btn trial-modal-button">
+                    Probaj 2 meseca besplatno
+                </button>
+                <p class="cta-note">
+                    Bez instalacija i obaveza, uz našu podršku.
+                </p>
+            </div>
+
+            <div class="cta-features">
+                <div class="cta-feature">
+                    <div class="cta-feature-value">2 meseca</div>
+                    <div class="cta-feature-label">Potpuno besplatno</div>
+                </div>
+                <div class="cta-feature">
+                    <div class="cta-feature-value">Isti dan</div>
+                    <div class="cta-feature-label">Podrška na srpskom</div>
+                </div>
+                <div class="cta-feature">
+                    <div class="cta-feature-value">✓</div>
+                    <div class="cta-feature-label">Garantovan kvalitet</div>
+                </div>
+            </div>
+
+            <div class="cta-footer">
+                <nav class="footer-nav" aria-label="Navigacija u podnožju">
+                    <a href="index.html">Početna</a>
+                    <a href="magacin.html">Magacin</a>
+                    <a href="evidencija-radnog-vremena.html">Radno vreme</a>
+                    <a href="proizvodnja.html">Proizvodnja</a>
+                    <a href="projekti-i-troskovi.html">Projekti i troškovi</a>
+                    <a href="index.html#cene">Cenovnik</a>
+                    <a href="https://app.tempuserp.com" target="_blank" rel="noopener">Prijava</a>
+                </nav>
+                <p>
+                    <span>Tempus ERP - Napravljen za srpske firme</span>
+                    <span aria-hidden="true">|</span>
+                    <a href="mailto:info@tempuserp.com">info@tempuserp.com</a>
+                    <span aria-hidden="true">|</span>
+                    <a href="tel:+381648202951">+381 64 820 2951</a>
+                </p>
+                <div class="cta-social" aria-label="Društvene mreže">
+                    <a href="https://www.linkedin.com/company/tempuserp" target="_blank" rel="noopener noreferrer" class="cta-social-link" aria-label="Tempus ERP LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://www.instagram.com/tempuserp/" target="_blank" rel="noopener noreferrer" class="cta-social-link" aria-label="Tempus ERP Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Trial Request Modal -->
+<div id="trial-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="trial-modal-title">
     <div class="modal-content">
-        <span class="close-button">&times;</span>
-        <h2>Započnite besplatni probni period</h2>
-        <p>Popunite formu ispod i naš tim će Vas kontaktirati u najkraćem roku.</p>
+        <button type="button" class="close-button" id="closeTrialModal" aria-label="Zatvori prozor">&times;</button>
+        <h2 id="trial-modal-title">Započnite besplatni probni period</h2>
+        <p>Popunite formu ispod i naš tim će vas kontaktirati u najkraćem roku.</p>
         <form id="trial-form">
-            <label for="name">Puno ime i prezime</label>
-            <input type="text" id="name" name="name" required>
+            <div class="form-group">
+                <label for="name">Puno ime i prezime</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
 
-            <label for="email">Email adresa</label>
-            <input type="email" id="email" name="email" required>
+            <div class="form-group">
+                <label for="email">Email adresa</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
 
-            <label for="phone">Broj telefona</label>
-            <input type="tel" id="phone" name="phone" required>
+            <div class="form-group">
+                <label for="phone">Broj telefona</label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel">
+            </div>
 
-            <label for="company">Naziv firme</label>
-            <input type="text" id="company" name="company" required>
+            <div class="form-group">
+                <label for="company">Naziv firme</label>
+                <input type="text" id="company" name="company" required autocomplete="organization">
+            </div>
 
-            <input type="text" id="address" name="address" style="display:none" autocomplete="off">
-            <input type="text" id="company_website" name="company_website" style="display:none" autocomplete="off">
+            <!-- Anti-spam honeypot fields -->
+            <input type="text" id="address" name="address" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="text" id="company_website" name="company_website" style="display:none" tabindex="-1" autocomplete="off">
 
-            <button type="submit" class="btn-primary">Pošalji prijavu</button>
+            <div id="trial-form-error" class="form-error" role="alert" hidden>
+                Došlo je do greške pri slanju prijave. Molimo pokušajte ponovo ili nas kontaktirajte direktno na
+                <a href="mailto:info@tempuserp.com">info@tempuserp.com</a> ili
+                <a href="tel:+381648202951">+381 64 820 2951</a>.
+            </div>
+
+            <button type="submit" id="trial-submit-btn" class="btn-primary">Pošalji prijavu</button>
         </form>
     </div>
 </div>
 
-<div id="trial-confirm-modal" class="modal">
+<!-- Trial Confirmation Modal -->
+<div id="trial-confirm-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
     <div class="modal-content">
-        <span class="close-button">&times;</span>
-        <h2>Prijava uspešno poslata!</h2>
-        <p>Hvala na interesovanju. Naš tim će vas uskoro kontaktirati.</p>
-        <button class="btn-primary close-button">U redu</button>
+        <button type="button" class="close-button close-confirm-modal" aria-label="Zatvori prozor">&times;</button>
+        <h2 id="confirm-modal-title">Prijava je uspešno poslata!</h2>
+        <p>Hvala na interesovanju. Naš tim će vas uskoro kontaktirati radi dogovora oko probnog perioda.</p>
+        <button type="button" class="btn-primary close-confirm-modal">U redu</button>
     </div>
 </div>
 
 <script src="site.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8049c5e886934be48baedafa59e27abb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

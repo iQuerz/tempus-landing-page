@@ -3,195 +3,207 @@ function toggleAccordion(trigger) {
     const content = trigger.nextElementSibling;
     const isActive = trigger.classList.contains('active');
 
-    // Close all other accordions
-    const allTriggers = document.querySelectorAll('.accordion-trigger');
-    const allContents = document.querySelectorAll('.accordion-content');
+    document.querySelectorAll('.accordion-trigger').forEach((btn) => {
+        btn.classList.remove('active');
+        btn.setAttribute('aria-expanded', 'false');
+    });
+    document.querySelectorAll('.accordion-content').forEach((panel) => {
+        panel.classList.remove('active');
+        panel.style.maxHeight = null;
+    });
 
-    allTriggers.forEach(t => t.classList.remove('active'));
-    allContents.forEach(c => c.style.maxHeight = null);
-
-    // Toggle current accordion if it wasn't active
     if (!isActive) {
         trigger.classList.add('active');
+        trigger.setAttribute('aria-expanded', 'true');
         content.classList.add('active');
         content.style.maxHeight = content.scrollHeight + 'px';
     }
 }
 
-// Animations Section
-window.addEventListener('DOMContentLoaded', () => {
-    // Trigger fade-in elements
-    const fadeInElements = document.querySelectorAll('.fade-in-element');
-    fadeInElements.forEach((el, index) => {
-        el.style.animationDelay = `${0.3 + index * 0.3}s`;
-        el.classList.add('fade-in-trigger');
-    });
+document.addEventListener('DOMContentLoaded', () => {
+    // Mobile navbar toggle
+    const navbarToggle = document.getElementById('navbarToggle');
+    const navbarMenu = document.getElementById('navbarMenu');
 
-    // Trigger slide-in for hero image
-    const heroImage = document.querySelector('.slide-in-right');
-    if (heroImage) {
-        heroImage.classList.add('slide-in-right'); // already has class
-    }
-});
-
-window.addEventListener('DOMContentLoaded', () => {
-    const el = document.querySelector('.typewriter');
-    const fullText = el.getAttribute('data-text');
-    let currentChar = 0;
-
-    function typeNextChar() {
-        if (currentChar <= fullText.length) {
-            el.textContent = fullText.substring(0, currentChar);
-            currentChar++;
-            setTimeout(typeNextChar, 80); // brzina kucanja
+    function closeMobileMenu() {
+        if (navbarMenu && navbarToggle) {
+            navbarMenu.classList.remove('is-open');
+            navbarToggle.setAttribute('aria-expanded', 'false');
         }
     }
 
-    typeNextChar();
-});
+    if (navbarToggle && navbarMenu) {
+        navbarToggle.addEventListener('click', () => {
+            const isOpen = navbarMenu.classList.toggle('is-open');
+            navbarToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
 
-
-// Submission form section
-document.addEventListener('DOMContentLoaded', function() {
     // Smooth scroll for anchor links
-    const links = document.querySelectorAll('a[href^="#"]');
-    links.forEach(link => {
-        link.addEventListener('click', function(e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href');
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+            const targetId = link.getAttribute('href');
+            closeMobileMenu();
+
+            if (targetId === '#') {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
-                targetElement.scrollIntoView({ behavior: 'smooth' });
+                e.preventDefault();
+                const isHighlightTarget = targetElement.classList.contains('pricing-highlight-box');
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: isHighlightTarget ? 'center' : 'start'
+                });
+
+                if (isHighlightTarget) {
+                    targetElement.classList.remove('is-highlighted');
+                    void targetElement.offsetWidth;
+                    targetElement.classList.add('is-highlighted');
+                }
             }
         });
     });
 
-    // Modal functionality
-    const loadedAt = Date.now();
-    const trialModal = document.getElementById('trial-modal');
-    const openModalButtons = document.querySelectorAll('.trial-modal-button');
-    const closeModalButton = document.querySelector('.close-button');
-    const trialForm = document.getElementById('trial-form');
+    // Hero video playback
+    const videoContainer = document.getElementById('heroVideoContainer');
+    const video = document.getElementById('tempusVideo');
+    const playOverlay = document.getElementById('playOverlay');
 
-    if (trialModal && openModalButtons.length && closeModalButton && trialForm) {
-        openModalButtons.forEach(button => {
-            // Check if the button is inside the modal form itself
-            if (!button.closest('#trial-form')) {
-                button.addEventListener('click', (e) => {
-                    e.preventDefault(); // Prevent form submission if it's a submit button
-                    trialModal.style.display = 'block';
-                });
+    if (videoContainer && video && playOverlay) {
+        let hasStarted = false;
+
+        videoContainer.addEventListener('click', () => {
+            if (hasStarted) return;
+            hasStarted = true;
+
+            playOverlay.style.display = 'none';
+            video.controls = true;
+
+            const playPromise = video.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+                playPromise.catch(() => {});
             }
-        });
 
-        closeModalButton.addEventListener('click', () => {
-            trialModal.style.display = 'none';
-        });
+            const requestFs =
+                video.requestFullscreen ||
+                video.webkitRequestFullscreen ||
+                video.msRequestFullscreen;
 
-        window.addEventListener('click', (event) => {
-            if (event.target == trialModal) {
-                trialModal.style.display = 'none';
-            }
-        });
-
-        trialForm.addEventListener('submit', (event) => {
-            event.preventDefault();
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const phone = document.getElementById('phone').value;
-            const company = document.getElementById('company').value;
-            
-            const address = document.getElementById('address').value;
-            const company_website = document.getElementById('company_website').value;
-
-            const payload = {
-                name,
-                email,
-                phone,
-                company,
-                loadedAt,
-                address,
-                company_website
-            };
-
-            // Slanje ka Discord Webhook-u
-            fetch("https://tempus-contact-modal.rasicdnikola.workers.dev", {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload)
-            })
-                .then(res => {
-                    if (!res.ok) {
-                        console.error('Greška prilikom slanja:', res.statusText);
+            if (requestFs) {
+                try {
+                    const fsResult = requestFs.call(video);
+                    if (fsResult && typeof fsResult.catch === 'function') {
+                        fsResult.catch(() => {});
                     }
-                })
-                .catch(err => console.error('Greška u fetch pozivu:', err));
-
-            trialModal.style.display = 'none';
-            trialForm.reset();
-
-            console.log('Prijava poslata:', { name, email, phone, company });
-            
-            let confirmModalMessage = ''; // ovde da se stavi tekst za gresku ako je bila greska i tekst za kontakt ako je bilo ok
-            const confirmModal = document.getElementById('trial-confirm-modal');
-            if (confirmModal) {
-                confirmModal.style.display = 'block';
-
-                // Zatvaranje kada se klikne dugme u modalu
-                confirmModal.querySelectorAll('.close-button').forEach(btn => {
-                    btn.addEventListener('click', () => {
-                        confirmModal.style.display = 'none';
-                    });
-                });
-
-                // Zatvaranje klikom van modala
-                window.addEventListener('click', (event) => {
-                    if (event.target === confirmModal) {
-                        confirmModal.style.display = 'none';
-                    }
-                });
+                } catch (_) {
+                    // Fallback to inline playback if fullscreen is blocked
+                }
             }
         });
     }
-});
 
-document.addEventListener("DOMContentLoaded", function() {
-    const videoContainer = document.getElementById('heroVideoContainer');
-    const video = document.getElementById('tempusVideo');
-    console.log(video)
-    const playBtn = document.getElementById('playOverlay');
+    // Trial request & confirmation modals
+    const loadedAt = Date.now();
+    const trialModal = document.getElementById('trial-modal');
+    const confirmModal = document.getElementById('trial-confirm-modal');
+    const openModalButtons = document.querySelectorAll('.trial-modal-button');
+    const closeTrialModalBtn = document.getElementById('closeTrialModal');
+    const trialForm = document.getElementById('trial-form');
+    const submitBtn = document.getElementById('trial-submit-btn');
+    const formError = document.getElementById('trial-form-error');
 
-    videoContainer.addEventListener('click', function() {
-        // 1. Vraćamo prave kontrole tek kada se video pokrene
-        video.setAttribute('controls', 'controls');
-        
-        // 2. Sklanjamo naše dizajnirano dugme
-        playBtn.style.display = 'none';
-        
-        // 3. Puštamo video
-        video.play();
-        console.log(video)
+    function openTrialModal() {
+        closeMobileMenu();
+        if (formError) formError.hidden = true;
+        if (trialModal) trialModal.style.display = 'block';
+    }
 
-        // 4. Zahtevamo Fullscreen (svaki browser ima svoju komandu)
-        if (video.requestFullscreen) {
-            video.requestFullscreen();
-        } else if (video.webkitRequestFullscreen) { /* Safari/iOS */
-            video.webkitRequestFullscreen();
-        } else if (video.msRequestFullscreen) { /* IE/Edge */
-            video.msRequestFullscreen();
+    function closeTrialModal() {
+        if (trialModal) trialModal.style.display = 'none';
+    }
+
+    function closeConfirmModal() {
+        if (confirmModal) confirmModal.style.display = 'none';
+    }
+
+    openModalButtons.forEach((button) => {
+        if (!button.closest('#trial-form')) {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                openTrialModal();
+            });
         }
     });
 
-    // BONUS TRIK: Šta ako korisnik izađe iz fullscreen-a usred videa?
-    // Lepo je da se video pauzira i da se vrati ono lepo Play dugme.
-    document.addEventListener('fullscreenchange', exitHandler);
-    document.addEventListener('webkitfullscreenchange', exitHandler); // Safari
-    
-    function exitHandler() {
-        if (!document.fullscreenElement && !document.webkitIsFullScreen) {
-            video.pause();
-            video.removeAttribute('controls');
-            playBtn.style.display = 'flex';
+    if (closeTrialModalBtn) {
+        closeTrialModalBtn.addEventListener('click', closeTrialModal);
+    }
+
+    // Attach confirm modal close listeners once
+    if (confirmModal) {
+        confirmModal.querySelectorAll('.close-confirm-modal').forEach((btn) => {
+            btn.addEventListener('click', closeConfirmModal);
+        });
+    }
+
+    window.addEventListener('click', (event) => {
+        if (event.target === trialModal) closeTrialModal();
+        if (event.target === confirmModal) closeConfirmModal();
+    });
+
+    window.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+            closeTrialModal();
+            closeConfirmModal();
+            closeMobileMenu();
         }
+    });
+
+    if (trialForm && submitBtn) {
+        const defaultBtnText = submitBtn.textContent;
+
+        trialForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            if (formError) formError.hidden = true;
+
+            const payload = {
+                name: document.getElementById('name').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                company: document.getElementById('company').value.trim(),
+                loadedAt,
+                address: document.getElementById('address').value,
+                company_website: document.getElementById('company_website').value
+            };
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Slanje...';
+
+            try {
+                const res = await fetch('https://tempus-contact-modal.rasicdnikola.workers.dev', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!res.ok) {
+                    throw new Error(`HTTP ${res.status}`);
+                }
+
+                closeTrialModal();
+                trialForm.reset();
+                if (confirmModal) confirmModal.style.display = 'block';
+            } catch (_) {
+                if (formError) formError.hidden = false;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = defaultBtnText;
+            }
+        });
     }
 });

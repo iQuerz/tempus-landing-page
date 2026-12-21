@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /source-assets/
+
+Sitemap: https://www.tempuserp.com/sitemap.xml
